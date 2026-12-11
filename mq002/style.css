@@ -12,6 +12,13 @@
     justify-content: space-between;
 }
 
+.boxheader{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /*background-color: aquamarine;*/
+}
+
 #cinza{
     color: gray;
     font-weight: bold;
