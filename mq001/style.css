@@ -32,8 +32,8 @@
         gap: 5px;
     }
 }
-
-@media screen and (min-width: 480px) and (max-width: 768px) {
+/*uma unidade a mais para não ter sobreposição com o celuluar e uma a menos para nao ter com pc*/
+@media screen and (min-width: 481px) and (max-width: 767px) {
     .card{
         background-color: #49eb25;
     }
@@ -44,7 +44,11 @@
     }
 
     .card{
-        flex-basis: 300px;
+        /*flex-basis: 300px; Isso não garante dois cartões por linha em todas as larguras de tablet.
+
+        Por exemplo, em uma tela de 600px, considerando o padding e o gap, dois cartões com base de 300px não cabem.*/
+
+        flex: 1 1 calc(50% - 10px);/*ANEXO A*/
     }
 }
 
