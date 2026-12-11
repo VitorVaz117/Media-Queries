@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.containerheader{
+    padding: 10px;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+#cinza{
+    color: gray;
+    font-weight: bold;
+}
+
+.container {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+
+    background-color: rgb(255, 255, 255);
+}
+
+.card {
+    min-height: 600px;
+
+    background-color: rgb(255, 255, 255);
+    border: 1px solid black;
+
+    flex: 1;/*independentemente de um ter mais texto ou imagem que o outro terão o mesmo tamanho*/
+
+    padding: 20px;
+    border-radius: 30px;
+
+    display: flex;
+    flex-direction: column;/*deixa cada elemento um em baixo do outro*/
+}
+
+.boxinferior{
+    margin-top: auto;/*Empurra um elemento para o fim do espaço disponível no eixo vertical quando ele está dentro de um container Flexbox (display: flex; flex-direction: column;)*/
+
+    display: flex;
+    justify-content: space-between;/*coloca o botão à esquerda e o preço à direita*/
+
+    padding: 5px 10px 5px 10px;
+
+    background-color: rgb(252, 252, 252);
+
+    align-items: center;
+}
+
+.boximg{
+    /*imagens diferentes dentro de container padronizado*/
+
+    object-fit: contain;
+    /*contain e cover mantêm a proporção original da imagem (sem distorcer ou esticar), mas resolvem o encaixe de jeitos opostos: contain mostra a imagem inteira dentro da caixa (podendo sobrar espaço vazio), enquanto cover preenche a caixa inteira (podendo cortar as bordas).*/  
+
+    /*obrigatorio definir a altura e a largura*/
+    width: 100%;
+    min-height: 300px;
+
+    margin-bottom: 10px;
+
+    /*background-color: rgb(185, 0, 0);*/
+}
+
+.categoria{
+    color: grey;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 0.1em; /* aumenta o espaço entre as letras */
+}
+
+.btcomprar{
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: orangered;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.preco{
+    color: orangered;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 600px) { /*1 card por linha*/
+
+    .card{
+        background-color: rgb(255, 255, 255);
+    }
+
+    .container{
+        display: flex;
+        flex-direction: column;
+    }
+
+}
+
+@media screen and (min-width: 601px) and (max-width: 899px) { /*2 cards por linha*/
+    .card{
+        background-color: rgb(252, 252, 252);
+    }
+
+    .container{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .card{
+        flex: 1 1 calc(50% - 10px);
+    }
+
+    .boximg{
+
+    }
+}
+
+@media screen and (min-width: 900px) { /*4 cards por linha*/
+    .card{
+        background-color: rgb(255, 255, 255)
+    }
+}
+
