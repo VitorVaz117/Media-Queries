@@ -30,6 +30,8 @@ header > div{
     padding: 10px;
 
     background-color: rgb(255, 255, 255);
+
+    flex-wrap: wrap;
 }
 
 .card {
@@ -107,7 +109,7 @@ header > div{
     }
 
     .container{
-        display: flex;
+        /*display: flex; nao precisa pq já tem no container*/
         flex-direction: column;
     }
 
@@ -119,16 +121,20 @@ header > div{
     }
 
     .container{
-        display: flex;
-        flex-wrap: wrap;
+        /*display: flex; nao precisa pq já tem no container*/
+        /*flex-wrap: wrap;*/
     }
 
     .card{
         flex: 1 1 calc(50% - 10px);
-    }
+        /*
+        A conta fica:
+        . 50% de 900px = 450px.
+        . 450px - 10px = 440px.
+        . Dois cartões de 440px + gap de 20px = 900px.
 
-    .boximg{
-
+        Assim, conseguimos duas colunas.
+        */
     }
 }
 
