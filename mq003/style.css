@@ -21,6 +21,7 @@
     justify-content: space-between;
 
     align-items: center;  
+    flex-wrap: wrap;
 }
 
 .logo{
@@ -38,8 +39,15 @@ i:hover{
 
 
 nav {
-  display: none;
- 
+  display: none;/*none*/
+}
+
+nav.ativo {/*Isso fará com que o menu apareça quando receber a classe ativo.*/
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;/*o nav ocupa a largura toda da linha de baixo*/
+    margin-top: 10px;
 }
 
 a{
@@ -51,6 +59,8 @@ a:hover{
     text-decoration: underline;/*coloca o sublinhado*/
     text-underline-offset: 10px;/*aumenta o espaçamento do sublinhado*/
 }
+
+/*ANEXO A - retirei o codigo pq consegui encontrar uma solução mais simples: que é a de alterar o hmtl.*/
 
 /* Mobile primeiro*/
 
@@ -80,9 +90,12 @@ a:hover{
 
     nav {
         display: flex;
-        gap: 10px;
+        gap: 20px;
     }
 
+    .menu i {
+        display: none;
+    }
 
 }
 
