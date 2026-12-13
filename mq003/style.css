@@ -47,25 +47,16 @@ a{
     color: black;
 }
 
+a:hover{
+    text-decoration: underline;/*coloca o sublinhado*/
+    text-underline-offset: 10px;/*aumenta o espaçamento do sublinhado*/
+}
 
 /* Mobile primeiro*/
 
 /* Tablet — entre 768px e 1023px */
-@media screen and (min-width: 768px) {
-
-    nav{
-        display: flex;
-        gap: 20px;
-    }
-
-    a:hover{
-        text-decoration: underline;/*coloca o sublinhado*/
-        text-underline-offset: 10px;/*aumenta o espaçamento do sublinhado*/
-    }
-    
-    .menu i{
-        display: none;
-    }
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    /*não precisou mecher*/
 }
 
 /* Desktop — 1024px ou mais */
@@ -85,6 +76,11 @@ a{
 
     a{
         color: white;
+    }
+
+    nav {
+        display: flex;
+        gap: 10px;
     }
 
 
